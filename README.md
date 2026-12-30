@@ -1,56 +1,20 @@
-# Welcome to your Expo app 👋
+# Olá programador 👋, Trago um novo Projeto 😮
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Olá novamente, me chamo Victor Massao (conhecido como pela web como Crom), e quero estudar **MOBILE** atualmente, e para este repositório, tenho a intenção de construir um ***App Android*** que realize operações com um bando de dados, autenticação e tratamentos de segurança entregue por outra plataforma, dando conhecimentos mais aprofundados sobre *API's*, banco de dados, protocolos de comunicação web, portas, camadas de segurança e clean code. Para isto, utilizarei o ***React Native*** e o ***Supabase***, além de demais ferramentas e tecnologias que fundamentará o software proposto.
 
-## Get started
+### Ferramentas & Tecnologias Utilizadas:
 
-1. Install dependencies
+[![React Native](https://skillicons.dev/icons?i=react)](https://reactnative.dev/)
+[![Supabase](https://skillicons.dev/icons?i=supabase)](https://supabase.com/)
 
-   ```bash
-   npm install
-   ```
+### Contas de Criadores e Programadores que estou me referenciando:
 
-2. Start the app
++ [*Sujeito Programador*](https://www.youtube.com/@Sujeitoprogramador)
 
-   ```bash
-   npx expo start
-   ```
+---
+### OBSERVAÇÕES:
 
-In the output, you'll find options to open the app in a
+(Ainda não há observações sobre o projeto)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Lembrete:
+Estes projetos tem como objetivo final desenvolver conhecimento da área de Programação e Engenharia de Software, não possuindo interesse econômico e autorais.
